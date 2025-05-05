@@ -22,7 +22,10 @@ Maybes:
 - Add the print of the status when connecting to server
 
 To Research/implement:
-- Connect the functions to buttons
+- Connect the functions to buttons:
+  * button to connect and print the status on screen
+  * button to events happening?
+  * button to cut the execution in case of errors?
 - Display the events to frontEnd
 - How to cut the execution of a client/device from frontEnd in order to reset it
 
