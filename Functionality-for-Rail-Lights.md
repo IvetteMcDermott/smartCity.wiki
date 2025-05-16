@@ -10,6 +10,7 @@ Dependencies used:
 - path
 - node-schedule
 - express: FrontEnd
+- ejs: FrontEnd
 - dayjs (time format)
 - bootstrap
 
