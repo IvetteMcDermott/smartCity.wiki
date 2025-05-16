@@ -11,6 +11,7 @@ Dependencies used:
 - node-schedule
 - express: FrontEnd
 - dayjs (time format)
+- bootstrap
 
 Functionality
 - Connect to Server: When running the client/device the server print the name as signal that its being detected => PRINT IN BOTH ✅
